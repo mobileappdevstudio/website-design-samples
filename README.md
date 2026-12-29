@@ -106,6 +106,4 @@ Open your own home page on a phone and ask:
 
 ---
 
-Designed by [Mobile App Dev Studio](https://mobileappdevstudio.com/). You're welcome to learn from these designs, but please ask before copying them.
-
-See also: [Mobile app design samples](https://github.com/mobileappdevstudio/mobile-app-design-samples)
+Designed by Mobile App Dev Studio. If you need a site like these, see our [website design and development](https://mobileappdevstudio.com/website-development/) page. You're welcome to learn from these designs, but please ask before copying them.
